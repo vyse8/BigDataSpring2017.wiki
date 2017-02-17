@@ -9,5 +9,14 @@ In the image above, you can see some of the input data on the left, as well as t
 ![Confusion Matrix and Accuracy](https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%204/Documentation/Confusion%20Matrix%20and%20Accuracy.PNG)
 As you can see, the accuracy of the model was listed at 66% and the confusion matrix had an appropriate diagonal trend in regards to class attribution.   
 
+**2. Google Conversion API (Optional: Bonus Points)**
 
+**Build a simple application to have a conversion about the summary you had generated about your video in Lab Assignment 3 Video Annotation. **
 
+For this application, I used the API.AI site to create my own agent.  I then gave that agent the following intents as seen below:
+![Intents](https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%204/Documentation/Google%20Intents.PNG)
+After integrating this with Google Actions, I was able to preview the agent.  Using the Web Simulator I achieved the following test dialog:
+![Dialog 1](https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%204/Documentation/Google%20Dialog%201.png)
+![Dialog 2](https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%204/Documentation/Google%20Dialog%202.png)
+
+All source code and input/output data can be in the Lab 4 Source and Documentation folders.
