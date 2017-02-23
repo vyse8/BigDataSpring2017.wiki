@@ -20,3 +20,14 @@ Once the Submit button is clicked, the custom.js code would trigger which would 
 Once the UI was deployed and my Simple Server was running, typing "testing" into my application and clicking Submit yielded the following result:
 ![Word Count Output](https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%205/Documentation/Output/Word%20Count.PNG)
 
+**3. Google Conversion Actions API Build a simple application to have a conversion using Google Conversation Actions API about the summary you had generated about your video. Refer to Tutorial 5 Conversion Actions API tutorial.**
+
+For this application, I used the API.AI site to create my own agent.  I then gave that agent the following intents as seen below:
+![Intents](https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%205/Documentation/Google%20Intents.PNG)
+After integrating this with Google Actions, I was able to preview the agent.  Using the Web Simulator I achieved the following test dialog:
+![Dialog 1](https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%205/Documentation/Output/Google%20Dialog%201.png)
+![Dialog 2](https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%205/Documentation/Output/Google%20Dialog%202.png)
+
+I was able to confirm that the behavior and the response results are the same when tested against an actual Google Home Device
+
+All source code and input/output data can be found in the Lab 5 Source and Documentation folders.
