@@ -1,0 +1,29 @@
+**1.	Spark Programming:  **
+**Write a spark program for the following Machine Learning Task.  **
+**Create your own dataset for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms (e.g., Decision Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained.**
+**In the Wiki Page, include a brief description of your dataset and your approach and results for image classification **
+
+For this application I split each executable into a separate classification algorithm.  I decided to use Decision Tree for the first one as seen here:
+![Decision Tree](https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%206/Documentation/Decision%20Tree.PNG)
+
+My dataset consisted of an image of cheese, a cow, and a house.  After performing the feature extraction seen below, I was able to pass these values into the classification algorithms.
+![Feature Extraction](https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%206/Documentation/Feature%20Extraction.PNG)
+
+The decision tree algorithm provided me with the following results for accuracy and it's associated confusion matrix:
+![Accuracy and Confusion Matrix]
+(https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%206/Documentation/Decision%20Tree%20Accuracy%20and%20Confusion%20Matrix.PNG)
+
+After the decision tree algorithm completed, I turned my attention to the Random Forest classification algorithm.  This was structured as follows:
+![Random Forest](https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%206/Documentation/Random%20Forest.PNG)
+
+After running my dataset through the Random Forest model, it returned the following accuracy and confusion matrix:
+![Random Forest Accuracy and Confusion Matrix]
+(https://github.com/vyse8/BigDataSpring2017/blob/master/Lab%206/Documentation/Random%20Forest.PNG)
+
+**2.	Android Application using Spark API/Clarifei API**
+**Write an Android application **
+**1)	Image classification (fuzzy) and object detection through the Spark API  **
+**2)	Image classification/object detection using Clarifei API https://www.clarifai.com/api**
+**Refer to Tutorial 6 for fuzzy image classification/object detection**
+**Refer to Tutorial 5 Spark API tutorial.**
+**Refer to Tutorial 3 Clarifei API tutorial.**
